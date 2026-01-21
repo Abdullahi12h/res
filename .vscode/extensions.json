@@ -1,0 +1,11 @@
+{
+    "recommendations": [
+        "dsznajder.es7-react-js-snippets",
+        "bradlc.vscode-tailwindcss",
+        "mongodb.mongodb-vscode",
+        "rangav.vscode-thunder-client",
+        "usernamehw.errorlens",
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode"
+    ]
+}
